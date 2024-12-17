@@ -81,3 +81,4 @@ apply_k8s_manifests
 # Hash 5490
 # Hash 5828
 # Hash 3143
+# Hash 6098
